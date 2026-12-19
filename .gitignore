@@ -1,0 +1,8 @@
+.DS_Store
+**/.DS_Store
+__MACOSX/
+.workbuddy/
+.git/
+node_modules/
+*.log
+Thumbs.db
